@@ -10,3 +10,4 @@ dist/
 *.tar.gz
 venv/
 packages/python/src/eepy_page_i18n/locales
+.DS_Store
