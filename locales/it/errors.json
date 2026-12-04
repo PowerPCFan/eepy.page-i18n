@@ -1,1 +1,35 @@
-{}
+{
+  "auth": {
+    "ACCOUNT_DISABLED": "",
+    "CODE_EXPIRED": "",
+    "CODE_INVALID": "",
+    "INVALID_CAPTCHA": "",
+    "INVALID_CREDENTIALS": "",
+    "INVALID_MFA": "",
+    "INVALID_SESSION": "",
+    "INVALID_TOKEN": "",
+    "MFA_REQUIRED": "",
+    "RATE_LIMITED": "",
+    "UNAUTHORIZED": "",
+    "USER_NOT_FOUND": "",
+    "VERIFICATION_REQUIRED": ""
+  },
+  "domains": {
+    "ALREADY_EXISTS": "",
+    "FAILED_DELETE": "",
+    "FAILED_UPDATE": "",
+    "INVALID_NAME": "",
+    "LIMIT_REACHED": "",
+    "NOT_FOUND": "",
+    "RESERVED": ""
+  },
+  "general": {
+    "contactSupport": "",
+    "unhandledTitle": ""
+  },
+  "network": {
+    "FAILED_TO_FETCH": "",
+    "SERVER_ERROR": "",
+    "UNEXPECTED": ""
+  }
+}
