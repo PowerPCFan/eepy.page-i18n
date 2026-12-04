@@ -1,1 +1,38 @@
-{}
+{
+  "fields": {
+    "domainExtension": "",
+    "subdomain": "",
+    "target": "",
+    "targetPlaceholderA": "",
+    "targetPlaceholderAaaa": "",
+    "targetPlaceholderCname": "",
+    "targetPlaceholderTxt": ""
+  },
+  "manage": {
+    "active": "",
+    "blocked": "",
+    "dnsConfig": "",
+    "pending": "",
+    "status": "",
+    "title": ""
+  },
+  "types": {
+    "A": "",
+    "AAAA": "",
+    "CNAME": "",
+    "TXT": ""
+  },
+  "validation": {
+    "emptyName": "",
+    "emptyTarget": "",
+    "invalidCname": "",
+    "invalidIpv4": "",
+    "invalidIpv6": "",
+    "invalidName": "",
+    "invalidTxt": ""
+  },
+  "warning": {
+    "actionRequired": "",
+    "banner": ""
+  }
+}
