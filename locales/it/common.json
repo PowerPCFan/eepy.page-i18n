@@ -1,1 +1,182 @@
-{}
+{
+  "actions": {
+    "back": "",
+    "cancel": "",
+    "close": "",
+    "confirm": "",
+    "copied": "",
+    "copy": "",
+    "delete": "",
+    "deleting": "",
+    "dismiss": "",
+    "done": "",
+    "goHome": "",
+    "loading": "",
+    "next": "",
+    "reload": "",
+    "save": "",
+    "saving": ""
+  },
+  "banner": {
+    "dismiss": "",
+    "serverDifficulties": ""
+  },
+  "cookieConsent": {
+    "buttonLabel": "",
+    "buttonTitle": "",
+    "modal": {
+      "acceptAllBtn": "",
+      "acceptNecessaryBtn": "",
+      "description": "",
+      "showPreferencesBtn": "",
+      "title": ""
+    },
+    "preferences": {
+      "acceptAllBtn": "",
+      "acceptNecessaryBtn": "",
+      "analyticsDesc": "",
+      "analyticsTitle": "",
+      "closeIconLabel": "",
+      "cookies": {
+        "eepyDesc": "",
+        "eepyName": "",
+        "gaDesc": "",
+        "gaName": "",
+        "sentryDesc": "",
+        "sentryName": "",
+        "speedInsightsDesc": "",
+        "speedInsightsName": ""
+      },
+      "headers": {
+        "description": "",
+        "domain": "",
+        "name": ""
+      },
+      "necessaryDesc": "",
+      "necessaryTitle": "",
+      "savePreferencesBtn": "",
+      "serviceCounterLabel": "",
+      "settingsDesc": "",
+      "settingsTitle": "",
+      "title": ""
+    }
+  },
+  "donate": {
+    "alreadyDonated": "",
+    "ariaLabel": "",
+    "description": "",
+    "kofi": "",
+    "remindLater": "",
+    "title": ""
+  },
+  "footer": {
+    "contact": "",
+    "faq": "",
+    "legal": "",
+    "officialDomains": "",
+    "privacy": "",
+    "readThis": "",
+    "reportText": "",
+    "support": "",
+    "terms": ""
+  },
+  "kofiThanks": {
+    "instructions": "",
+    "lead": "",
+    "title": ""
+  },
+  "landing": {
+    "alwaysFree": {
+      "graphicText1": "",
+      "graphicText2": "",
+      "graphicText3": "",
+      "paragraph1": "",
+      "paragraph2": "",
+      "title": ""
+    },
+    "claim": {
+      "available": "",
+      "checking": "",
+      "claimBtn": "",
+      "desc": "",
+      "descHighlight": "",
+      "placeholderSuffix": "",
+      "taken": "",
+      "title": "",
+      "tryAnother": ""
+    },
+    "features": {
+      "free": "",
+      "modernUi": "",
+      "userFriendly": ""
+    },
+    "hero": {
+      "dashboard": "",
+      "freeSubdomains": "",
+      "madeSimple": "",
+      "signUp": "",
+      "tagline": ""
+    },
+    "management": {
+      "paragraph1": "",
+      "paragraph2": "",
+      "paragraph3": "",
+      "title": ""
+    },
+    "openSource": {
+      "backendRepo": "",
+      "frontendRepo": "",
+      "paragraph1": "",
+      "paragraph2": "",
+      "reposLead": "",
+      "title": ""
+    },
+    "servicesSupport": {
+      "andMore": "",
+      "graphicTitle": "",
+      "lead": "",
+      "supportedSocials": "",
+      "title": "",
+      "webHosting": ""
+    },
+    "tunneling": {
+      "paragraph1": "",
+      "paragraph2": "",
+      "title": ""
+    }
+  },
+  "nav": {
+    "account": "",
+    "dashboard": "",
+    "docs": "",
+    "home": "",
+    "report": "",
+    "support": "",
+    "toggleMenu": "",
+    "tunneling": ""
+  },
+  "passwordStrength": {
+    "descriptors": {
+      "fair": "",
+      "strong": "",
+      "unknown": "",
+      "veryStrong": "",
+      "veryWeak": "",
+      "weak": ""
+    },
+    "sentences": {
+      "fair": "",
+      "strong": "",
+      "tooWeak": "",
+      "unknown": "",
+      "veryStrong": ""
+    }
+  },
+  "theme": {
+    "auto": "",
+    "dark": "",
+    "label": "",
+    "light": "",
+    "name": ""
+  }
+}

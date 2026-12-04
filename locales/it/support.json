@@ -1,1 +1,105 @@
-{}
+{
+  "abuseVuln": {
+    "abuseButton": "",
+    "abuseItems": {
+      "item1": "",
+      "item2": "",
+      "item3": ""
+    },
+    "abusePrompt": "",
+    "abuseTitle": "",
+    "copyAbuseTemplate": "",
+    "copyVulnTemplate": "",
+    "emailSectionDesc": "",
+    "emailSectionTitle": "",
+    "templateCopied": "",
+    "title": "",
+    "vulnButton": "",
+    "vulnItems": {
+      "item1": "",
+      "item2": "",
+      "item3": "",
+      "item4": "",
+      "item5": ""
+    },
+    "vulnPrompt": "",
+    "vulnTitle": ""
+  },
+  "center": {
+    "browseFaq": "",
+    "bugsDesc": "",
+    "bugsTitle": "",
+    "diagButton": "",
+    "diagDesc": "",
+    "diagTitle": "",
+    "emailSupport": "",
+    "faqDesc": "",
+    "faqPrompt": "",
+    "generalDesc": "",
+    "generalTitle": "",
+    "privacyButton": "",
+    "securityDesc": "",
+    "securityTitle": "",
+    "termsButton": "",
+    "termsPrivacyDesc": "",
+    "termsPrivacyTitle": "",
+    "title": "",
+    "visitReportHub": ""
+  },
+  "channels": {
+    "discord": "",
+    "email": "",
+    "github": ""
+  },
+  "diagnostics": {
+    "commit": "",
+    "copied": "",
+    "copyButton": "",
+    "description": "",
+    "ipAddress": "",
+    "resolution": "",
+    "server": "",
+    "title": "",
+    "userAgent": "",
+    "username": ""
+  },
+  "infra": {
+    "description": "",
+    "sections": {
+      "api": "",
+      "dns": "",
+      "mail": "",
+      "other": "",
+      "web": ""
+    },
+    "title": ""
+  },
+  "lead": "",
+  "report": {
+    "abuseType": "",
+    "detailsLabel": "",
+    "detailsPlaceholder": "",
+    "domainLabel": "",
+    "lead": "",
+    "submit": "",
+    "submitting": "",
+    "successDesc": "",
+    "successTitle": "",
+    "title": "",
+    "types": {
+      "malware": "",
+      "other": "",
+      "phishing": "",
+      "vulnerability": ""
+    }
+  },
+  "reportHub": {
+    "abuseDesc": "",
+    "abuseTitle": "",
+    "bugsDesc": "",
+    "bugsTitle": "",
+    "lead": "",
+    "title": ""
+  },
+  "title": ""
+}
