@@ -241,8 +241,7 @@
   "keepEditing": "",
   "navigation": {
     "api": "",
-    "domains": "",
-    "tunneling": ""
+    "domains": ""
   },
   "notes": {
     "removeSuffixDesc": "",
@@ -300,29 +299,9 @@
       "type": ""
     },
     "save": "",
-    "saving": "",
-    "serveoManaged": ""
+    "saving": ""
   },
   "title": "",
-  "tunneling": {
-    "commandHeader": "",
-    "commandHint": "",
-    "copiedCommand": "",
-    "description": "",
-    "intro": "",
-    "title": ""
-  },
-  "tunnelingPage": {
-    "copied": "",
-    "couldNotDelete": "",
-    "couldNotLoad": "",
-    "createTunnel": "",
-    "portUpdated": "",
-    "portUpdatedDesc": "",
-    "title": "",
-    "tunnelConfigured": "",
-    "tunnelConfiguredDesc": ""
-  },
   "yourDomains": "",
   "yourDomainsDesc": ""
 }

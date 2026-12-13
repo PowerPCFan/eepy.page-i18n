@@ -138,11 +138,6 @@
       "supportedSocials": "Sosiaalinen media",
       "title": "Tuki useille eri palveluille",
       "webHosting": "Verkkosivujen majoitus"
-    },
-    "tunneling": {
-      "paragraph1": "Ei porttiohjausta? Ei julkista IP-osoitetta? Ei hätää, eepy.page tarjoaa saumattoman tunnelointikokemuksen, jonka avulla voit julkaista paikalliset palvelusi internetiin!",
-      "paragraph2": "Tunnelointipalvelumme perustuu Serveo-ratkaisuun. Avaa hallintapaneelimme nähdäksesi helpot ohjeet paikallisten palvelujesi liittämiseen eepy.page-aliverkkotunnukseen.",
-      "title": "Luotettava tunnelointi"
     }
   },
   "nav": {
@@ -152,8 +147,7 @@
     "home": "Etusivu",
     "report": "Ilmoita",
     "support": "Tuki",
-    "toggleMenu": "Avaa tai sulje valikko",
-    "tunneling": "Tunnelointi"
+    "toggleMenu": "Avaa tai sulje valikko"
   },
   "passwordStrength": {
     "descriptors": {

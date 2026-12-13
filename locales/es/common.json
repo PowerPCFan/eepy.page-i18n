@@ -138,11 +138,6 @@
       "supportedSocials": "Redes sociales",
       "title": "Soporte para múltiples servicios",
       "webHosting": "Alojamiento web"
-    },
-    "tunneling": {
-      "paragraph1": "¿Sin reenvío de puertos? ¿Sin IP pública? No te preocupes, eepy.page ofrece una experiencia de túneles fluida que te permite exponer tus servicios locales a internet.",
-      "paragraph2": "Nuestro servicio de túneles funciona con Serveo. Simplemente visita nuestro panel para ver instrucciones sencillas para conectar tus servicios locales a un subdominio de eepy.page.",
-      "title": "Túneles robustos"
     }
   },
   "nav": {
@@ -152,8 +147,7 @@
     "home": "Inicio",
     "report": "Reportar",
     "support": "Soporte",
-    "toggleMenu": "Alternar menú de navegación",
-    "tunneling": "Túneles"
+    "toggleMenu": "Alternar menú de navegación"
   },
   "passwordStrength": {
     "descriptors": {

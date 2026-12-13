@@ -138,11 +138,6 @@
       "supportedSocials": "",
       "title": "",
       "webHosting": ""
-    },
-    "tunneling": {
-      "paragraph1": "",
-      "paragraph2": "",
-      "title": ""
     }
   },
   "nav": {
@@ -152,8 +147,7 @@
     "home": "",
     "report": "",
     "support": "",
-    "toggleMenu": "",
-    "tunneling": ""
+    "toggleMenu": ""
   },
   "passwordStrength": {
     "descriptors": {

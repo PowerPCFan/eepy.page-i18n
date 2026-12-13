@@ -2,7 +2,6 @@
   "nav": {
     "home": "Home",
     "dashboard": "Dashboard",
-    "tunneling": "Tunneling",
     "account": "Account",
     "report": "Report",
     "support": "Support",
@@ -164,11 +163,6 @@
       "paragraph1": "You can register, delete, and modify domains straight from our dashboard, designed to be convenient and user-friendly.",
       "paragraph2": "There is no need to use a convoluted CLI or a request form, and you don't have to wait for any domain verification.",
       "paragraph3": "Subdomain registrations are seamlessly added to our database and DNS servers the second you register them."
-    },
-    "tunneling": {
-      "title": "Robust tunneling",
-      "paragraph1": "No port forwarding? No public IP? Fear not, eepy.page provides a seamless tunneling experience, allowing you to forward your local services to the internet!",
-      "paragraph2": "Our tunneling service is powered by Serveo. Simply visit our simple dashboard for easy instructions on attaching your local services to an eepy.page subdomain."
     },
     "openSource": {
       "title": "Completely open-source",

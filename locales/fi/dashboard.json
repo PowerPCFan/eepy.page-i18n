@@ -241,8 +241,7 @@
   "keepEditing": "Jatka muokkaamista",
   "navigation": {
     "api": "API-tunnisteet",
-    "domains": "Verkkotunnukset",
-    "tunneling": "Tunnelointi"
+    "domains": "Verkkotunnukset"
   },
   "notes": {
     "removeSuffixDesc": "eepy.page lisää automaattisesti verkkotunnuksesi \".eepy.page\"-osan",
@@ -300,29 +299,9 @@
       "type": "Tyyppi"
     },
     "save": "Tallenna",
-    "saving": "Tallennetaan...",
-    "serveoManaged": "Hallittu tunneloinnin kautta"
+    "saving": "Tallennetaan..."
   },
   "title": "Hallintapaneeli",
-  "tunneling": {
-    "commandHeader": "SSH-tunnelointikomento",
-    "commandHint": "Suorita tämä komento tietokoneellasi liittääksesi paikallisen portin {port} verkkotunnukseen {domain}:",
-    "copiedCommand": "SSH-komento kopioitu leikepöydälle",
-    "description": "Ohjaa paikalliset portit eepy.page-verkkotunnukseen käyttämällä Serveo SSH -tunnelointia.",
-    "intro": "Tunneloinnin avulla voit julkaista paikalliset verkkopalvelimet ja kehitysympäristöt ilman porttiohjausta tai julkista IP-osoitetta.",
-    "title": "Serveo-tunnelointi"
-  },
-  "tunnelingPage": {
-    "copied": "Kopioitu leikepöydälle",
-    "couldNotDelete": "Tunnelia ei voitu poistaa",
-    "couldNotLoad": "Tunneleita ei voitu ladata",
-    "createTunnel": "Luo tunneli",
-    "portUpdated": "Tunnelin portti päivitetty",
-    "portUpdatedDesc": "Käynnistä SSH-prosessi uudelleen päivitetyllä komennolla.",
-    "title": "eepy.page-tunnelointi",
-    "tunnelConfigured": "Tunneli määritetty",
-    "tunnelConfiguredDesc": "Suorita luotu SSH-komento muodostaaksesi yhteyden tunneliin."
-  },
   "yourDomains": "Verkkotunnuksesi",
   "yourDomainsDesc": "Tässä ovat kaikki verkkotunnuksesi. Napsauta \"Muokkaa\" minkä tahansa verkkotunnuksen kohdalla muuttaaksesi sen tietuetyyppiä tai kohdearvoja."
 }

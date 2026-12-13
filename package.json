@@ -7,7 +7,7 @@
     ],
     "scripts": {
         "build": "npm run --workspace=@powerpcfan/eepy-page-i18n build",
-        "check": "node scripts/validate-catalogs.mjs",
+        "check": "node scripts/validate-catalogs.mjs && python3 scripts/find-unused-keys.py",
         "publish:frontend": "bash scripts/publish-frontend.sh",
         "publish:backend": "bash scripts/publish-backend.sh"
     }

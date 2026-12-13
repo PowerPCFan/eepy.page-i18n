@@ -241,8 +241,7 @@
   "keepEditing": "Seguir editando",
   "navigation": {
     "api": "Tokens de API",
-    "domains": "Dominios",
-    "tunneling": "Túneles"
+    "domains": "Dominios"
   },
   "notes": {
     "removeSuffixDesc": "eepy.page añade automáticamente la parte \".eepy.page\" de tu dominio",
@@ -300,29 +299,9 @@
       "type": "Tipo"
     },
     "save": "Guardar",
-    "saving": "Guardando...",
-    "serveoManaged": "Administrado mediante túnel"
+    "saving": "Guardando..."
   },
   "title": "Panel de control",
-  "tunneling": {
-    "commandHeader": "Comando de túnel SSH",
-    "commandHint": "Ejecuta este comando en tu equipo para vincular el puerto local {port} a {domain}:",
-    "copiedCommand": "Comando SSH copiado al portapapeles",
-    "description": "Reenvía puertos locales a un dominio de eepy.page utilizando túneles SSH de Serveo.",
-    "intro": "Los túneles te permiten exponer servidores web locales y entornos de desarrollo sin configurar reenvío de puertos ni poseer una IP pública.",
-    "title": "Túneles de Serveo"
-  },
-  "tunnelingPage": {
-    "copied": "Copiado al portapapeles",
-    "couldNotDelete": "No se pudo eliminar el túnel",
-    "couldNotLoad": "No se pudieron cargar los túneles",
-    "createTunnel": "Crear túnel",
-    "portUpdated": "Puerto del túnel actualizado",
-    "portUpdatedDesc": "Reinicia el proceso SSH con el comando actualizado.",
-    "title": "Tunneling de eepy.page",
-    "tunnelConfigured": "Túnel configurado",
-    "tunnelConfiguredDesc": "Ejecuta el comando SSH generado para conectar al túnel."
-  },
   "yourDomains": "Tus dominios",
   "yourDomainsDesc": "Estos son todos tus dominios. Haz clic en \"Editar\" en cualquier dominio para modificar su tipo de registro o valores de destino."
 }

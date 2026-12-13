@@ -39,7 +39,6 @@
   },
   "navigation": {
     "domains": "Domains",
-    "tunneling": "Tunneling",
     "api": "API Tokens"
   },
   "stats": {
@@ -71,8 +70,7 @@
     "saving": "Saving...",
     "cancel": "Cancel",
     "copy": "Copy domain",
-    "copied": "Copied {domain}",
-    "serveoManaged": "Managed via Tunneling"
+    "copied": "Copied {domain}"
   },
   "dialogs": {
     "delete": {
@@ -89,14 +87,6 @@
       "confirm": "Discard changes",
       "cancel": "Keep editing"
     }
-  },
-  "tunneling": {
-    "title": "Serveo Tunneling",
-    "description": "Forward local ports to an eepy.page domain using Serveo SSH tunneling.",
-    "intro": "Tunneling lets you expose local web servers and development environments without configuring port forwarding or owning a public IP.",
-    "commandHeader": "SSH Tunnel Command",
-    "commandHint": "Run this command on your machine to attach local port {port} to {domain}:",
-    "copiedCommand": "SSH command copied to clipboard"
   },
   "account": {
     "title": "Account Settings",
@@ -139,8 +129,8 @@
       "whatHappens": "What will happen when you delete your account:",
       "domainsDnsLabel": "Domains & DNS:",
       "domainsDnsDesc": "All registered subdomains and DNS records will be permanently deleted from our nameservers and released for anyone else to claim.",
-      "tunnelsApiLabel": "Tunnels & API:",
-      "tunnelsApiDesc": "All active tunnels will disconnect, and all API keys will be revoked.",
+      "tunnelsApiLabel": "API:",
+      "tunnelsApiDesc": "All API keys will be immediately revoked.",
       "accountDataLabel": "Account Data:",
       "accountDataDesc": "Your credentials, 2FA settings, session tokens, and referral links will be permanently wiped from our servers.",
       "emailSentNotice": "A confirmation link will be sent to {email} to finalize the deletion.",
@@ -313,16 +303,5 @@
       "permissionErrorDesc": "You do not own all of the specified domains.",
       "createFailedTitle": "Failed to Create API Key"
     }
-  },
-  "tunnelingPage": {
-    "title": "eepy.page tunneling",
-    "createTunnel": "Create Tunnel",
-    "couldNotLoad": "Could not load tunnels",
-    "tunnelConfigured": "Tunnel configured",
-    "tunnelConfiguredDesc": "Run the generated SSH command to connect to the tunnel.",
-    "copied": "Copied to clipboard",
-    "couldNotDelete": "Could not delete tunnel",
-    "portUpdated": "Tunnel port updated",
-    "portUpdatedDesc": "Restart the SSH process with the updated command."
   }
 }
